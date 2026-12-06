@@ -1,0 +1,4202 @@
+[
+  {
+    "id": "capital_01",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "capital_02",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "capital_03",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "capital_04",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "capital_05",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "capital_06",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "capital_07",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "capital_08",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "capital_09",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "capital_10",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "capital_11",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "capital_12",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "capital_13",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "capital_14",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "capital_15",
+    "dimension_id": "capital",
+    "dimension": "Available capital",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_01",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_02",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_03",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_04",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_05",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_06",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_07",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_08",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_09",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_10",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_11",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_12",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_13",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_14",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "skills_15",
+    "dimension_id": "skills",
+    "dimension": "Skills and expertise",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_01",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_02",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_03",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_04",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_05",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_06",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_07",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_08",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_09",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_10",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_11",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_12",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_13",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_14",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "experience_15",
+    "dimension_id": "experience",
+    "dimension": "Relevant experience",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_01",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_02",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_03",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_04",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_05",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_06",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_07",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_08",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_09",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_10",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_11",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_12",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_13",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_14",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "interests_15",
+    "dimension_id": "interests",
+    "dimension": "Interests and motivation",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_01",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_02",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_03",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_04",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_05",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_06",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_07",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_08",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_09",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_10",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_11",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_12",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_13",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_14",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "time_15",
+    "dimension_id": "time",
+    "dimension": "Time availability",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_01",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_02",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_03",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_04",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_05",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_06",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_07",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_08",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_09",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_10",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_11",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_12",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_13",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_14",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_capacity_15",
+    "dimension_id": "risk_capacity",
+    "dimension": "Risk capacity",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_01",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_02",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_03",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_04",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_05",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_06",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_07",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_08",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_09",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_10",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_11",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_12",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_13",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_14",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "risk_tolerance_15",
+    "dimension_id": "risk_tolerance",
+    "dimension": "Risk tolerance",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_01",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_02",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_03",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_04",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_05",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_06",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_07",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_08",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_09",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_10",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_11",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_12",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_13",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_14",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "income_needs_15",
+    "dimension_id": "income_needs",
+    "dimension": "Income needs",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_01",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_02",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_03",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_04",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_05",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_06",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_07",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_08",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_09",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_10",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_11",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_12",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_13",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_14",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "assets_15",
+    "dimension_id": "assets",
+    "dimension": "Existing assets",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_01",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_02",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_03",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_04",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_05",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_06",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_07",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_08",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_09",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_10",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_11",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_12",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_13",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_14",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "network_15",
+    "dimension_id": "network",
+    "dimension": "Relationships and access",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_01",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_02",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_03",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_04",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_05",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_06",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_07",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_08",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_09",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_10",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_11",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_12",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_13",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_14",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "location_15",
+    "dimension_id": "location",
+    "dimension": "Location and access",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_01",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_02",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_03",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_04",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_05",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_06",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_07",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_08",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_09",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_10",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_11",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_12",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_13",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_14",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "market_15",
+    "dimension_id": "market",
+    "dimension": "Market understanding",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_01",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_02",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_03",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_04",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_05",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_06",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_07",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_08",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_09",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_10",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_11",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_12",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_13",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_14",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "customer_access_15",
+    "dimension_id": "customer_access",
+    "dimension": "Customer access",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_01",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_02",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_03",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_04",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_05",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_06",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_07",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_08",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_09",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_10",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_11",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_12",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_13",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_14",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "operations_15",
+    "dimension_id": "operations",
+    "dimension": "Operational ability",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_01",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_02",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_03",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_04",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_05",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_06",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_07",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_08",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_09",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_10",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_11",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_12",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_13",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_14",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "sales_15",
+    "dimension_id": "sales",
+    "dimension": "Sales ability",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_01",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_02",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_03",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_04",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_05",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_06",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_07",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_08",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_09",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_10",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_11",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_12",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_13",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_14",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "digital_15",
+    "dimension_id": "digital",
+    "dimension": "Digital capability",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_01",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_02",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_03",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_04",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_05",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_06",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_07",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_08",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_09",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_10",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_11",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_12",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_13",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_14",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "education_15",
+    "dimension_id": "education",
+    "dimension": "Education and credentials",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_01",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_02",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_03",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_04",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_05",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_06",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_07",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_08",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_09",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_10",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_11",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_12",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_13",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_14",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "health_capacity_15",
+    "dimension_id": "health_capacity",
+    "dimension": "Work capacity",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_01",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_02",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_03",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_04",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_05",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_06",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_07",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_08",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_09",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_10",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_11",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_12",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_13",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_14",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "family_15",
+    "dimension_id": "family",
+    "dimension": "Family responsibilities",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_01",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_02",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_03",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_04",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_05",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_06",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_07",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_08",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_09",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_10",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_11",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_12",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_13",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_14",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "cashflow_15",
+    "dimension_id": "cashflow",
+    "dimension": "Current cash flow",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_01",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_02",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_03",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_04",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_05",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_06",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_07",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_08",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_09",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_10",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_11",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_12",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_13",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_14",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "debt_15",
+    "dimension_id": "debt",
+    "dimension": "Debt position",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_01",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_02",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_03",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_04",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_05",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_06",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_07",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_08",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_09",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_10",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_11",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_12",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_13",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_14",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "emergency_15",
+    "dimension_id": "emergency",
+    "dimension": "Emergency reserves",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_01",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_02",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_03",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_04",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_05",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_06",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_07",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_08",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_09",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_10",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_11",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_12",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_13",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_14",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "goals_15",
+    "dimension_id": "goals",
+    "dimension": "Wealth goals",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_01",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_02",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_03",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_04",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_05",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_06",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_07",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_08",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_09",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_10",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_11",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_12",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_13",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_14",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "timeline_15",
+    "dimension_id": "timeline",
+    "dimension": "Time horizon",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_01",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_02",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_03",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_04",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_05",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_06",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_07",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_08",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_09",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_10",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_11",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_12",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_13",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_14",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "scalability_15",
+    "dimension_id": "scalability",
+    "dimension": "Scalability preference",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_01",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_02",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_03",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_04",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_05",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_06",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_07",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_08",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_09",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_10",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_11",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_12",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_13",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_14",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "ownership_15",
+    "dimension_id": "ownership",
+    "dimension": "Ownership preference",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_01",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_02",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_03",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_04",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_05",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_06",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_07",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_08",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_09",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_10",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_11",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_12",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_13",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_14",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "regulation_15",
+    "dimension_id": "regulation",
+    "dimension": "Regulatory readiness",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_01",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_02",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_03",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_04",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_05",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_06",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_07",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_08",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_09",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_10",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_11",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_12",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_13",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_14",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "competition_15",
+    "dimension_id": "competition",
+    "dimension": "Competitive landscape",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_01",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_02",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_03",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_04",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_05",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_06",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_07",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_08",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_09",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_10",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_11",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_12",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_13",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_14",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "supply_15",
+    "dimension_id": "supply",
+    "dimension": "Supply chain access",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_01",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_02",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_03",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_04",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_05",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_06",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_07",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_08",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_09",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_10",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_11",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_12",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_13",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_14",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "technology_15",
+    "dimension_id": "technology",
+    "dimension": "Technology access",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_01",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_02",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_03",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_04",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_05",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_06",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_07",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_08",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_09",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_10",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_11",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_12",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_13",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_14",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "learning_15",
+    "dimension_id": "learning",
+    "dimension": "Learning agility",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_01",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_02",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_03",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_04",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_05",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_06",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_07",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_08",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_09",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_10",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_11",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_12",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_13",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_14",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "discipline_15",
+    "dimension_id": "discipline",
+    "dimension": "Execution discipline",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_01",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_02",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_03",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_04",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_05",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_06",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_07",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_08",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_09",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_10",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_11",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_12",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_13",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_14",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "values_15",
+    "dimension_id": "values",
+    "dimension": "Values and constraints",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_01",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_02",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_03",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_04",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_05",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_06",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_07",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_08",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_09",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_10",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_11",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_12",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_13",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_14",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "diversification_15",
+    "dimension_id": "diversification",
+    "dimension": "Concentration preference",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_01",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "What evidence shows that customers will pay for this?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_02",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "What is the smallest affordable test you could run?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_03",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "Which resources do you already control?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_04",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "What important resource would you need to obtain?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_05",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "How many hours each week could you reliably commit?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_06",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "What could cause this opportunity to fail?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_07",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "How would you find your first five customers?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_08",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "What alternatives do customers use today?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_09",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "What skills would you need to strengthen?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_10",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "What would a realistic first-month budget include?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_11",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "How quickly could you receive the first payment?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_12",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "What legal or regulatory checks are required?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_13",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "How could you start without borrowing?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_14",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "What would make customers choose you?",
+    "response_type": "text",
+    "confidence_required": true
+  },
+  {
+    "id": "evidence_15",
+    "dimension_id": "evidence",
+    "dimension": "Evidence quality",
+    "question": "What result would make you stop or change direction?",
+    "response_type": "text",
+    "confidence_required": true
+  }
+]

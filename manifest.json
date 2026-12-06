@@ -1,0 +1,16 @@
+{
+  "name": "WEALTHPATH 26.0",
+  "short_name": "WEALTHPATH",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f8",
+  "theme_color": "#102a43",
+  "icons": [
+    {
+      "src": "resources/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ],
+  "description": "Global wealth-building, enterprise creation, sales growth and financial management platform"
+}

@@ -1,0 +1,9 @@
+{
+  "appId": "com.wealthpath.app",
+  "appName": "WEALTHPATH 26.0",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false
+  }
+}

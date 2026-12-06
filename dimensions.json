@@ -1,0 +1,177 @@
+[
+  {
+    "id": "capital",
+    "title": "Available capital",
+    "description": "Money available to start or acquire an opportunity"
+  },
+  {
+    "id": "skills",
+    "title": "Skills and expertise",
+    "description": "Practical abilities, qualifications and experience"
+  },
+  {
+    "id": "experience",
+    "title": "Relevant experience",
+    "description": "Past work, business and investment experience"
+  },
+  {
+    "id": "interests",
+    "title": "Interests and motivation",
+    "description": "Activities and problems that sustain your attention"
+  },
+  {
+    "id": "time",
+    "title": "Time availability",
+    "description": "Hours and schedule available for execution"
+  },
+  {
+    "id": "risk_capacity",
+    "title": "Risk capacity",
+    "description": "How much loss you can absorb without harming essentials"
+  },
+  {
+    "id": "risk_tolerance",
+    "title": "Risk tolerance",
+    "description": "How comfortable you feel with uncertainty and volatility"
+  },
+  {
+    "id": "income_needs",
+    "title": "Income needs",
+    "description": "How soon and how reliably you need cash flow"
+  },
+  {
+    "id": "assets",
+    "title": "Existing assets",
+    "description": "Equipment, land, tools, vehicles, property and networks"
+  },
+  {
+    "id": "network",
+    "title": "Relationships and access",
+    "description": "Customers, suppliers, mentors and professional contacts"
+  },
+  {
+    "id": "location",
+    "title": "Location and access",
+    "description": "Geography, infrastructure and customer access"
+  },
+  {
+    "id": "market",
+    "title": "Market understanding",
+    "description": "Knowledge of customer needs and competitors"
+  },
+  {
+    "id": "customer_access",
+    "title": "Customer access",
+    "description": "Ability to reach and serve paying customers"
+  },
+  {
+    "id": "operations",
+    "title": "Operational ability",
+    "description": "Ability to deliver consistently and manage processes"
+  },
+  {
+    "id": "sales",
+    "title": "Sales ability",
+    "description": "Prospecting, persuasion, negotiation and retention"
+  },
+  {
+    "id": "digital",
+    "title": "Digital capability",
+    "description": "Technology, online tools and digital distribution"
+  },
+  {
+    "id": "education",
+    "title": "Education and credentials",
+    "description": "Formal and informal learning relevant to opportunities"
+  },
+  {
+    "id": "health_capacity",
+    "title": "Work capacity",
+    "description": "Practical energy and physical demands you can sustain"
+  },
+  {
+    "id": "family",
+    "title": "Family responsibilities",
+    "description": "Care duties and household commitments"
+  },
+  {
+    "id": "cashflow",
+    "title": "Current cash flow",
+    "description": "Income stability, expenses and debt obligations"
+  },
+  {
+    "id": "debt",
+    "title": "Debt position",
+    "description": "Outstanding obligations and repayment pressure"
+  },
+  {
+    "id": "emergency",
+    "title": "Emergency reserves",
+    "description": "Accessible savings for unexpected essential costs"
+  },
+  {
+    "id": "goals",
+    "title": "Wealth goals",
+    "description": "Target outcomes, timeline and purpose"
+  },
+  {
+    "id": "timeline",
+    "title": "Time horizon",
+    "description": "How long you can wait for meaningful returns"
+  },
+  {
+    "id": "scalability",
+    "title": "Scalability preference",
+    "description": "Preference for growth beyond personal labour"
+  },
+  {
+    "id": "ownership",
+    "title": "Ownership preference",
+    "description": "Preference for owning assets or operating businesses"
+  },
+  {
+    "id": "regulation",
+    "title": "Regulatory readiness",
+    "description": "Licences, standards, permits and compliance"
+  },
+  {
+    "id": "competition",
+    "title": "Competitive landscape",
+    "description": "Ability to differentiate from alternatives"
+  },
+  {
+    "id": "supply",
+    "title": "Supply chain access",
+    "description": "Inputs, logistics, vendors and reliability"
+  },
+  {
+    "id": "technology",
+    "title": "Technology access",
+    "description": "Connectivity, devices, software and infrastructure"
+  },
+  {
+    "id": "learning",
+    "title": "Learning agility",
+    "description": "Willingness and ability to learn unfamiliar skills"
+  },
+  {
+    "id": "discipline",
+    "title": "Execution discipline",
+    "description": "Consistency, planning and follow-through"
+  },
+  {
+    "id": "values",
+    "title": "Values and constraints",
+    "description": "Ethical, faith, environmental or personal boundaries"
+  },
+  {
+    "id": "diversification",
+    "title": "Concentration preference",
+    "description": "Comfort with focus versus spreading exposure"
+  },
+  {
+    "id": "evidence",
+    "title": "Evidence quality",
+    "description": "Strength of evidence that demand and economics are real"
+  }
+]

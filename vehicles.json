@@ -1,0 +1,602 @@
+[
+  {
+    "category": "Agriculture",
+    "name": "Crop production",
+    "description": "Growing crops for sale"
+  },
+  {
+    "category": "Agriculture",
+    "name": "Horticulture",
+    "description": "Vegetables, herbs and flowers"
+  },
+  {
+    "category": "Agriculture",
+    "name": "Fruit orchard",
+    "description": "Long-term fruit production"
+  },
+  {
+    "category": "Agriculture",
+    "name": "Poultry layers",
+    "description": "Egg production"
+  },
+  {
+    "category": "Agriculture",
+    "name": "Broiler production",
+    "description": "Meat chicken production"
+  },
+  {
+    "category": "Agriculture",
+    "name": "Dairy farming",
+    "description": "Milk production"
+  },
+  {
+    "category": "Agriculture",
+    "name": "Beekeeping",
+    "description": "Honey and hive products"
+  },
+  {
+    "category": "Agriculture",
+    "name": "Fish farming",
+    "description": "Aquaculture"
+  },
+  {
+    "category": "Agriculture",
+    "name": "Pig farming",
+    "description": "Pork production"
+  },
+  {
+    "category": "Agriculture",
+    "name": "Goat farming",
+    "description": "Meat and milk goats"
+  },
+  {
+    "category": "Agriculture",
+    "name": "Seedling nursery",
+    "description": "Seedlings and planting materials"
+  },
+  {
+    "category": "Agriculture",
+    "name": "Irrigation services",
+    "description": "Irrigation installation and maintenance"
+  },
+  {
+    "category": "Trade",
+    "name": "Retail shop",
+    "description": "Everyday consumer goods"
+  },
+  {
+    "category": "Trade",
+    "name": "Wholesale distribution",
+    "description": "Bulk goods distribution"
+  },
+  {
+    "category": "Trade",
+    "name": "Specialty retail",
+    "description": "Focused product retail"
+  },
+  {
+    "category": "Trade",
+    "name": "Building materials supply",
+    "description": "Construction inputs"
+  },
+  {
+    "category": "Trade",
+    "name": "Hardware shop",
+    "description": "Tools and hardware"
+  },
+  {
+    "category": "Trade",
+    "name": "Food distribution",
+    "description": "Food sourcing and delivery"
+  },
+  {
+    "category": "Trade",
+    "name": "Import and distribution",
+    "description": "Sourcing products internationally"
+  },
+  {
+    "category": "Trade",
+    "name": "Online commerce",
+    "description": "Selling through digital channels"
+  },
+  {
+    "category": "Trade",
+    "name": "Second-hand goods",
+    "description": "Resale of used goods"
+  },
+  {
+    "category": "Trade",
+    "name": "Commission agency",
+    "description": "Connecting buyers and sellers"
+  },
+  {
+    "category": "Trade",
+    "name": "B2B procurement",
+    "description": "Supplying organisations"
+  },
+  {
+    "category": "Construction",
+    "name": "Roofing services",
+    "description": "Roof installation and repair"
+  },
+  {
+    "category": "Construction",
+    "name": "Masonry contracting",
+    "description": "Masonry and building work"
+  },
+  {
+    "category": "Construction",
+    "name": "Painting services",
+    "description": "Residential and commercial painting"
+  },
+  {
+    "category": "Construction",
+    "name": "Plumbing services",
+    "description": "Plumbing installation and repair"
+  },
+  {
+    "category": "Construction",
+    "name": "Electrical services",
+    "description": "Electrical installation and maintenance"
+  },
+  {
+    "category": "Construction",
+    "name": "Welding and fabrication",
+    "description": "Metal fabrication"
+  },
+  {
+    "category": "Construction",
+    "name": "Aluminium works",
+    "description": "Windows, doors and fittings"
+  },
+  {
+    "category": "Construction",
+    "name": "Tiles and finishing",
+    "description": "Floor and wall finishing"
+  },
+  {
+    "category": "Construction",
+    "name": "Equipment hire",
+    "description": "Construction equipment rental"
+  },
+  {
+    "category": "Construction",
+    "name": "Property development",
+    "description": "Developing property for sale or rent"
+  },
+  {
+    "category": "Construction",
+    "name": "Building maintenance",
+    "description": "Ongoing property maintenance"
+  },
+  {
+    "category": "Construction",
+    "name": "Quantity surveying",
+    "description": "Cost estimation services"
+  },
+  {
+    "category": "Transport",
+    "name": "Motorcycle transport",
+    "description": "Passenger or goods transport"
+  },
+  {
+    "category": "Transport",
+    "name": "Vehicle logistics",
+    "description": "Goods transportation"
+  },
+  {
+    "category": "Transport",
+    "name": "Courier service",
+    "description": "Parcel delivery"
+  },
+  {
+    "category": "Transport",
+    "name": "Vehicle rental",
+    "description": "Vehicle hire"
+  },
+  {
+    "category": "Transport",
+    "name": "Fleet management",
+    "description": "Managing transport fleets"
+  },
+  {
+    "category": "Transport",
+    "name": "Cold-chain delivery",
+    "description": "Temperature-controlled logistics"
+  },
+  {
+    "category": "Transport",
+    "name": "School transport",
+    "description": "Contracted student transport"
+  },
+  {
+    "category": "Services",
+    "name": "Barbershop or salon",
+    "description": "Personal grooming services"
+  },
+  {
+    "category": "Services",
+    "name": "Laundry service",
+    "description": "Washing and ironing"
+  },
+  {
+    "category": "Services",
+    "name": "Cleaning company",
+    "description": "Home and commercial cleaning"
+  },
+  {
+    "category": "Services",
+    "name": "Catering",
+    "description": "Food for events and workplaces"
+  },
+  {
+    "category": "Services",
+    "name": "Restaurant",
+    "description": "Prepared meals"
+  },
+  {
+    "category": "Services",
+    "name": "Accommodation",
+    "description": "Guest lodging"
+  },
+  {
+    "category": "Services",
+    "name": "Events services",
+    "description": "Event planning and equipment"
+  },
+  {
+    "category": "Services",
+    "name": "Security services",
+    "description": "Licensed security provision"
+  },
+  {
+    "category": "Services",
+    "name": "Repair workshop",
+    "description": "Repairing equipment and appliances"
+  },
+  {
+    "category": "Services",
+    "name": "Phone repair",
+    "description": "Mobile device repair"
+  },
+  {
+    "category": "Services",
+    "name": "Tailoring",
+    "description": "Clothing design and repair"
+  },
+  {
+    "category": "Services",
+    "name": "Photography",
+    "description": "Photography and media"
+  },
+  {
+    "category": "Professional",
+    "name": "Bookkeeping",
+    "description": "Small business financial records"
+  },
+  {
+    "category": "Professional",
+    "name": "Accounting practice",
+    "description": "Accounting and tax support"
+  },
+  {
+    "category": "Professional",
+    "name": "Business consulting",
+    "description": "Specialist business advice"
+  },
+  {
+    "category": "Professional",
+    "name": "Training and tutoring",
+    "description": "Education and skills instruction"
+  },
+  {
+    "category": "Professional",
+    "name": "Recruitment services",
+    "description": "Hiring and staffing"
+  },
+  {
+    "category": "Professional",
+    "name": "Legal services",
+    "description": "Licensed legal practice"
+  },
+  {
+    "category": "Professional",
+    "name": "Engineering consultancy",
+    "description": "Technical engineering services"
+  },
+  {
+    "category": "Digital",
+    "name": "Web design",
+    "description": "Websites for organisations"
+  },
+  {
+    "category": "Digital",
+    "name": "Software development",
+    "description": "Custom software products"
+  },
+  {
+    "category": "Digital",
+    "name": "Digital marketing",
+    "description": "Online customer acquisition"
+  },
+  {
+    "category": "Digital",
+    "name": "Content production",
+    "description": "Video, audio and written content"
+  },
+  {
+    "category": "Digital",
+    "name": "Online education",
+    "description": "Courses and learning products"
+  },
+  {
+    "category": "Digital",
+    "name": "SaaS product",
+    "description": "Subscription software"
+  },
+  {
+    "category": "Digital",
+    "name": "App development",
+    "description": "Mobile and web applications"
+  },
+  {
+    "category": "Digital",
+    "name": "IT support",
+    "description": "Technology support services"
+  },
+  {
+    "category": "Digital",
+    "name": "Data services",
+    "description": "Data processing and reporting"
+  },
+  {
+    "category": "Property",
+    "name": "Residential rental",
+    "description": "Long-term housing rental"
+  },
+  {
+    "category": "Property",
+    "name": "Commercial rental",
+    "description": "Shops and office rental"
+  },
+  {
+    "category": "Property",
+    "name": "Land holding",
+    "description": "Land acquisition and resale"
+  },
+  {
+    "category": "Property",
+    "name": "Property management",
+    "description": "Managing property for owners"
+  },
+  {
+    "category": "Property",
+    "name": "Short-stay accommodation",
+    "description": "Short-term lodging"
+  },
+  {
+    "category": "Property",
+    "name": "Storage facilities",
+    "description": "Storage space rental"
+  },
+  {
+    "category": "Property",
+    "name": "Student accommodation",
+    "description": "Student housing"
+  },
+  {
+    "category": "Manufacturing",
+    "name": "Food processing",
+    "description": "Processing agricultural products"
+  },
+  {
+    "category": "Manufacturing",
+    "name": "Baking",
+    "description": "Bread and baked goods"
+  },
+  {
+    "category": "Manufacturing",
+    "name": "Furniture making",
+    "description": "Furniture production"
+  },
+  {
+    "category": "Manufacturing",
+    "name": "Garments production",
+    "description": "Clothing production"
+  },
+  {
+    "category": "Manufacturing",
+    "name": "Soap and detergents",
+    "description": "Household cleaning products"
+  },
+  {
+    "category": "Manufacturing",
+    "name": "Packaging",
+    "description": "Packaging products"
+  },
+  {
+    "category": "Manufacturing",
+    "name": "Metal products",
+    "description": "Metal goods production"
+  },
+  {
+    "category": "Manufacturing",
+    "name": "Blocks and pavers",
+    "description": "Construction products"
+  },
+  {
+    "category": "Manufacturing",
+    "name": "Water products",
+    "description": "Bottled or treated water where licensed"
+  },
+  {
+    "category": "Finance",
+    "name": "Long-term diversified investing",
+    "description": "Diversified regulated investment products"
+  },
+  {
+    "category": "Finance",
+    "name": "Government securities",
+    "description": "Treasury bills and bonds"
+  },
+  {
+    "category": "Finance",
+    "name": "Pension contributions",
+    "description": "Long-term retirement saving"
+  },
+  {
+    "category": "Finance",
+    "name": "Listed shares",
+    "description": "Publicly traded equity investments"
+  },
+  {
+    "category": "Finance",
+    "name": "Regulated collective funds",
+    "description": "Professionally managed pooled funds"
+  },
+  {
+    "category": "Finance",
+    "name": "Business acquisition",
+    "description": "Buying an operating business"
+  },
+  {
+    "category": "Finance",
+    "name": "Franchise ownership",
+    "description": "Operating a franchise"
+  },
+  {
+    "category": "Creative",
+    "name": "Graphic design",
+    "description": "Visual communication services"
+  },
+  {
+    "category": "Creative",
+    "name": "Branding studio",
+    "description": "Brand strategy and identity"
+  },
+  {
+    "category": "Creative",
+    "name": "Music production",
+    "description": "Music recording and production"
+  },
+  {
+    "category": "Creative",
+    "name": "Craft products",
+    "description": "Handmade products"
+  },
+  {
+    "category": "Creative",
+    "name": "Publishing",
+    "description": "Books and educational materials"
+  },
+  {
+    "category": "Community",
+    "name": "Waste collection",
+    "description": "Waste collection and sorting"
+  },
+  {
+    "category": "Community",
+    "name": "Recycling",
+    "description": "Recovering reusable materials"
+  },
+  {
+    "category": "Community",
+    "name": "Water services",
+    "description": "Water supply or treatment services"
+  },
+  {
+    "category": "Community",
+    "name": "Energy services",
+    "description": "Solar and energy installation"
+  },
+  {
+    "category": "Community",
+    "name": "Childcare",
+    "description": "Licensed childcare services"
+  },
+  {
+    "category": "Community",
+    "name": "Elder care",
+    "description": "Care services subject to regulation"
+  },
+  {
+    "category": "Other",
+    "name": "Licensing intellectual property",
+    "description": "Royalties from owned IP"
+  },
+  {
+    "category": "Other",
+    "name": "Licensing a brand",
+    "description": "Brand licensing"
+  },
+  {
+    "category": "Other",
+    "name": "Referral partnerships",
+    "description": "Ethical referral income"
+  },
+  {
+    "category": "Other",
+    "name": "Equipment leasing",
+    "description": "Leasing productive equipment"
+  },
+  {
+    "category": "Other",
+    "name": "Cooperative enterprise",
+    "description": "Member-owned enterprise"
+  },
+  {
+    "category": "Other",
+    "name": "Export business",
+    "description": "Selling goods or services abroad"
+  },
+  {
+    "category": "Other",
+    "name": "Agritourism",
+    "description": "Visitor experiences linked to agriculture"
+  },
+  {
+    "category": "Other",
+    "name": "Water and sanitation products",
+    "description": "Products for water and sanitation"
+  },
+  {
+    "category": "Agriculture",
+    "name": "Mushroom cultivation",
+    "description": "Commercial mushroom production"
+  },
+  {
+    "category": "Agriculture",
+    "name": "Animal feed production",
+    "description": "Manufacturing and supplying livestock feed"
+  },
+  {
+    "category": "Trade",
+    "name": "Pharmacy retail",
+    "description": "Licensed medicine retail operation"
+  },
+  {
+    "category": "Transport",
+    "name": "Tricycle cargo services",
+    "description": "Local goods transport using cargo tricycles"
+  },
+  {
+    "category": "Services",
+    "name": "Vehicle washing",
+    "description": "Vehicle cleaning and detailing"
+  },
+  {
+    "category": "Manufacturing",
+    "name": "Charcoal briquettes",
+    "description": "Alternative fuel briquette production subject to local rules"
+  },
+  {
+    "category": "Property",
+    "name": "Property brokerage",
+    "description": "Licensed property sales and letting brokerage"
+  },
+  {
+    "category": "Digital",
+    "name": "Virtual assistant services",
+    "description": "Remote administrative and operational support"
+  }
+]

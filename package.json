@@ -1,0 +1,22 @@
+{
+  "name": "wealthpath-26",
+  "version": "26.0.0",
+  "private": true,
+  "description": "WEALTHPATH 26.0 Financial Management, Profit Optimization and Capital Allocation System",
+  "scripts": {
+    "start": "node server.js",
+    "build:android": "node scripts/prepare-android.js",
+    "cap:sync": "npm run build:android && cap sync android",
+    "android:debug": "npm run cap:sync && cd android && gradlew assembleDebug"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
