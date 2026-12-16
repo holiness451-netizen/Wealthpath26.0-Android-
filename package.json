@@ -1,8 +1,8 @@
 {
   "name": "wealthpath-26",
-  "version": "26.0.0",
+  "version": "26.5.0",
   "private": true,
-  "description": "WEALTHPATH 26.0 Financial Management, Profit Optimization and Capital Allocation System",
+  "description": "WEALTHPATH 26.5 Multi-Company Portfolio Intelligence",
   "scripts": {
     "start": "node server.js",
     "build:android": "node scripts/prepare-android.js",

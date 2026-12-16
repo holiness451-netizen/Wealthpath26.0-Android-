@@ -46,7 +46,17 @@ const server=http.createServer(async(req,res)=>{
     if(!parsed||!Array.isArray(parsed.translations)||parsed.translations.length!==items.length)throw new Error('Translation response format was invalid.');
     return send(res,200,{translations:parsed.translations.map((x,i)=>String(x??items[i]))});
    }
-   if(u.pathname==='/api/coach'){
+   if(u.pathname==='/api/company-execution-review'){
+    const snapshot=b.snapshot||{};const question=String(b.question||'Provide a practical review of my company execution.').slice(0,3000);
+    text=await askAI(baseInstructions+` Act as the user's disciplined AI Company Mentor and execution intelligence analyst. Review the supplied local company profile, tasks, milestones, KPIs, risks, weekly reviews, decisions, opportunities and customer activity. Treat all entries as user-supplied and unverified. Start with an executive diagnosis. Separate RECORDED FACTS, INFERENCES and UNKNOWN / MISSING DATA. Identify the single most important current execution constraint, explain the evidence and confidence, and state what evidence could disprove the diagnosis. Review overdue tasks, incomplete milestones, KPI actual-versus-target gaps only when values are comparable, high-likelihood/high-impact risks, missing owners/dates/proof, and gaps in customer validation or operating routines. Recommend no more than five prioritized actions. For every action include owner suggestion, next physical step, deadline suggestion, measurable completion evidence and key safeguard. Include a short 7-day plan and decision gates (continue, adjust, pause) without inventing thresholds. If the records are too sparse, say so and give the smallest useful data-collection plan. Do not fabricate customers, revenue, profit, market demand, market research, cash balances or business performance. Do not claim to monitor systems or take actions. Avoid guaranteed outcomes and legal, tax, accounting or regulated financial advice. Answer the user's question directly where possible.`, `WEALTHPATH 26.4 company execution review:
+${JSON.stringify(snapshot).slice(0,24000)}
+
+Offline diagnostic signals (computed from records, not independently verified):
+${JSON.stringify(b.localSignals||{}).slice(0,5000)}
+
+User's question:
+${question}${languageInstruction}`);
+   }else if(u.pathname==='/api/coach'){
     const message=String(b.message||'').slice(0,6000);if(!message.trim())return send(res,400,{error:'Message is required.'});
     text=await askAI(baseInstructions,`User question:\n${message}\n\nWEALTHPATH user context (user-provided local data; treat as private):\n${JSON.stringify(b.context||{}).slice(0,24000)}\n\nRespond with a clear analysis, practical next steps, key risks and one useful follow-up question.${languageInstruction}`);
    }else if(u.pathname==='/api/interpret'){
