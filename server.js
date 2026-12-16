@@ -32,7 +32,7 @@ const server=http.createServer(async(req,res)=>{
  applyCors(req,res);
  if(req.method==='OPTIONS'){res.writeHead(204);return res.end();}
  res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Referrer-Policy','strict-origin-when-cross-origin');res.setHeader('X-Frame-Options','DENY');
- if(req.method==='GET'&&u.pathname==='/api/health')return send(res,200,{configured:!!KEY,model:MODEL,version:'26.0'});
+ if(req.method==='GET'&&u.pathname==='/api/health')return send(res,200,{configured:!!KEY,model:MODEL,version:'28.0'});
  if(req.method==='POST'&&u.pathname.startsWith('/api/')){
   if(!rateLimit(req))return send(res,429,{error:'Too many requests. Please wait a minute.'});
   try{
@@ -98,6 +98,11 @@ ${question}${languageInstruction}`);
    }else if(u.pathname==='/api/business-intelligence'){
     const payload={ventures:Array.isArray(b.ventures)?b.ventures.slice(0,30):[],evidence:Array.isArray(b.evidence)?b.evidence.slice(0,40):[],actions:Array.isArray(b.actions)?b.actions.slice(0,50):[],operating:b.operating||{}};
     text=await askAI(baseInstructions+` Act as a global business intelligence director. Analyse multi-enterprise portfolio performance, customer evidence, market signals, operational exceptions and overdue actions. Give: (1) executive summary, (2) venture-by-venture assessment, (3) customer/market evidence quality and gaps, (4) prioritized decisions with rationale, (5) 30-day action plan with measurable KPIs, (6) risks and assumptions. Do not invent facts or claim live market research unless sources are actually supplied. Distinguish data, inference and unknowns. Flag mixed currencies or incomplete periods.`,JSON.stringify(payload)+languageInstruction);
+   }else if(u.pathname==='/api/venture-execution-review'){
+    const snapshot=b.snapshot||{};const question=String(b.question||'Review this venture and enterprise workspace.').slice(0,3500);
+    text=await askAI(baseInstructions+` Act as WEALTHPATH 28.0's integrated portfolio intelligence director and Business Doctor. Review only the supplied records. Separate RECORDED DATA, INFERENCES, ASSUMPTIONS and UNKNOWNs. Check company identity duplication, missing ownership and reporting currency, tasks without dates or evidence, customer pipeline gaps, unverified supplier dependencies, open risks, mixed currencies, missing financial records and conflicts between linked modules. Never invent revenue, profit, customer demand, supplier verification, legal compliance or market facts. Identify the three most material constraints, no more than seven prioritized actions, suggested owner, next physical step, evidence of completion, and a 30-day review plan. Clearly state that this is a snapshot, not continuous monitoring. Do not recommend a financial transaction or guarantee business outcomes.`, `WEALTHPATH 28.0 integrated workspace snapshot:
+${JSON.stringify(snapshot).slice(0,28000)}
+Question: ${question}${languageInstruction}`);
    }else if(u.pathname==='/api/opportunity-engine'){
     const market=String(b.market||'').slice(0,220),sector=String(b.sector||'').slice(0,180);
     if(!market||!sector)return send(res,400,{error:'Country / market and sector are required.'});

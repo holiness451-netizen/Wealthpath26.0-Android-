@@ -1,8 +1,8 @@
 {
   "name": "wealthpath-26",
-  "version": "26.6.1",
+  "version": "28.0.0",
   "private": true,
-  "description": "WEALTHPATH 26.6 with integrated Company Builder Academy and Opportunity-to-Enterprise Automation Engine",
+  "description": "WEALTHPATH 28.0 Unified Wealth and Enterprise Intelligence Super App",
   "scripts": {
     "start": "node server.js",
     "build:android": "node scripts/prepare-android.js",

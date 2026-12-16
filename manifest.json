@@ -1,5 +1,5 @@
 {
-  "name": "WEALTHPATH 26.5",
+  "name": "WEALTHPATH 28.0",
   "short_name": "WEALTHPATH",
   "start_url": "./",
   "display": "standalone",
@@ -12,5 +12,5 @@
       "type": "image/png"
     }
   ],
-  "description": "Global wealth-building, enterprise creation, sales growth and financial management platform"
+  "description": "Unified global wealth-building and enterprise intelligence platform"
 }

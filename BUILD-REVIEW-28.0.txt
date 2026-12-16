@@ -1,0 +1,33 @@
+WEALTHPATH 28.0 BUILD NOTES
+
+Base: WEALTHPATH 26.6.1 Integrated Company Builder Academy
+Release: 28.0.0
+
+Added:
+- Unified Wealth & Enterprise Intelligence workspace
+- Central company registry
+- Company-linked action register
+- Customer CRM foundation
+- Supplier record book with unverified status
+- Risk register
+- Legacy workspace integration preview and explicit project import
+- Workspace JSON export and merge-import
+- AI portfolio / Business Doctor endpoint: POST /api/venture-execution-review
+- Android web asset preparation for super-app-280.js
+
+Preserved all prior modules and source files.
+
+Known limitations:
+- Offline localStorage; no cloud database or cross-device sync
+- Legacy module records remain separate; no canonical cross-module identity yet
+- No complete authentication / authorization / role model
+- No independent security or penetration testing
+- AI requires server configuration and protected deployment
+- No live external transactions, messaging, automatic registration or background monitoring
+- APK not included; build Android separately
+
+Validation to run:
+- npm run build:android
+- node --check on JavaScript sources
+- JSON parse validation
+- Manual navigation, import/export, storage, and Android device tests
