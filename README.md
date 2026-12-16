@@ -117,3 +117,6 @@ The Android preparation script now copies `company-execution-intelligence.js` in
 ### Data and safety limitations
 
 Company and execution records remain in local browser/WebView storage unless the user explicitly requests an AI review or exports them. AI review history is also local. This release does not add authenticated cloud synchronization or multi-user access. Recommendations are decision support, not legal, tax, accounting, investment or regulated financial advice. Validate assumptions and verify local requirements before acting.
+
+## Version 26.6
+See `README-26.6.md` for the Opportunity-to-Enterprise Automation Engine, evidence safeguards and platform limitations.

@@ -1,8 +1,8 @@
 {
   "name": "wealthpath-26",
-  "version": "26.5.0",
+  "version": "26.6.1",
   "private": true,
-  "description": "WEALTHPATH 26.5 Multi-Company Portfolio Intelligence",
+  "description": "WEALTHPATH 26.6 with integrated Company Builder Academy and Opportunity-to-Enterprise Automation Engine",
   "scripts": {
     "start": "node server.js",
     "build:android": "node scripts/prepare-android.js",

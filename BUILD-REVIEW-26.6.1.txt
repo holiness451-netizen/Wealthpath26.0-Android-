@@ -1,0 +1,41 @@
+WEALTHPATH 26.6.1 — BUILD REVIEW
+================================
+
+Reviewed source: WEALTHPATH_26.6_Opportunity_to_Enterprise_Automation_Engine.zip
+
+Findings
+--------
+1. The Company Builder Academy source module was present:
+   company-builder-academy.js
+2. Its navigation button and page section were present in index.html.
+3. The Android asset-preparation script already includes the Academy module and
+   the Opportunity-to-Enterprise 26.6 module in the required asset list.
+4. The www/ web assets were regenerated from the root source using:
+   node scripts/prepare-android.js
+5. All 17 referenced JavaScript assets exist in www/.
+6. All 40 navigation tabs have matching page sections.
+7. JavaScript syntax checks passed for all root and preparation scripts.
+8. JSON validation passed for package, manifest, dimensions, questions and
+   vehicles data files.
+
+Changes in this corrected package
+---------------------------------
+- Updated app title and visible release label to WEALTHPATH 26.6.
+- Updated Academy section branding to identify it as part of 26.6.
+- Updated package metadata to 26.6.1.
+- Updated GitHub Actions workflow display/artifact names to 26.6.
+- Expanded README with exact Academy navigation and feature guidance.
+- Regenerated www/ using the Android preparation script.
+
+Company Builder Academy contents
+--------------------------------
+10 stages / 30 practical lessons, progress tracking, assignments, company
+project blueprint, opportunity records, customer records, formation checklist,
+SOP builder, mentor log, export and cross-workspace company synchronization.
+
+Build limitation
+----------------
+A native APK was NOT compiled in this environment. npm install did not finish
+within the available execution window, and this environment has no configured
+Android SDK/Gradle project. Use the included GitHub Actions workflow to compile
+the Android APK after uploading this source package to the repository.
